@@ -1,0 +1,12 @@
+.git
+.venv
+.web
+.states
+__pycache__
+*.pyc
+.pytest_cache
+.env
+dist
+uploaded_files
+*.zip
+tests

@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Beatrice Deck";
+  src: url("/fonts/BeatriceDeckTRIAL-Regular-BF64829e8e41476.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Beatrice Deck";
+  src: url("/fonts/BeatriceDeckTRIAL-Semibold-BF64829e8dec396.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Beatrice Deck";
+  src: url("/fonts/BeatriceDeckTRIAL-Bold-BF64829e8e9ca08.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Beatrice Deck";
+  src: url("/fonts/BeatriceDeckTRIAL-Extrabold-BF64829e8ed31e6.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+.radix-themes {
+  --heading-font-family: "Beatrice Deck", Georgia, serif;
+}
