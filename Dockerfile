@@ -18,7 +18,7 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
 
-COPY rxconfig.py ./
+COPY README.md rxconfig.py ./
 COPY pycothreads ./pycothreads
 COPY assets ./assets
 
