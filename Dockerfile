@@ -16,13 +16,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --frozen --no-dev --no-install-project
 
 COPY rxconfig.py ./
 COPY pycothreads ./pycothreads
 COPY assets ./assets
 
-RUN uv run reflex init
+RUN uv sync --frozen --no-dev && uv run reflex init
 
 EXPOSE 3000 8000
 
